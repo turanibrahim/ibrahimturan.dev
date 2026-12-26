@@ -888,6 +888,1773 @@
     ],
     "posts": [
       {
+        "id": "posts:testing-my-ai-planning-workflow-on-a-real-app:en",
+        "slug": "testing-my-ai-planning-workflow-on-a-real-app",
+        "status": "published",
+        "data": {
+          "title": "Testing My AI Planning Workflow on a Real App",
+          "excerpt": "Five and a half months of building Dumper across desktop, Android, and iOS with AI agents, 976 plan documents, and a lot of deleted features.",
+          "body": [
+            {
+              "_type": "block",
+              "_key": "k9",
+              "style": "normal",
+              "markDefs": [
+                {
+                  "_key": "k1",
+                  "_type": "link",
+                  "href": "https://ibrahimturan.com/blog/documentation-first-ai-development/"
+                },
+                {
+                  "_key": "k4",
+                  "_type": "link",
+                  "href": "https://dumperapp.com"
+                }
+              ],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "k0",
+                  "text": "A couple of months ago I wrote about ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "k2",
+                  "text": "how documentation helps when building with AI",
+                  "marks": ["k1"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "k3",
+                  "text": " on a simple website. After that I wanted to try the same approach on a real project. I've been developing ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "k5",
+                  "text": "Dumper",
+                  "marks": ["k4"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "k6",
+                  "text": " (",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "k7",
+                  "text": "dumperapp.com",
+                  "marks": ["code"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "k8",
+                  "text": ") for 5.5 months now, and I've been using my planning method on it for the last 3 months. It runs on all major operating systems, and I haven't written the code by hand. From development to deployment, AI agents did it under my supervision.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "kb",
+              "style": "h2",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "ka",
+                  "text": "Why I Built It",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "kd",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "kc",
+                  "text": "I have ADHD and I forget details easily. In a retro meeting, not remembering what you worked on looks a bit suspicious. So I started logging what I did next to my tasks: things I researched, presentations I prepped, what we talked about in meetings, what I needed to do after. The problem was keeping up with it. Every tool I tried felt messy. I just wanted something simple and fast where I could write something down, decide what it is later, open it anywhere, and have it synced.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "kh",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "ke",
+                  "text": "I found HabitNow for habits and daily tasks. It was detailed and smooth. The only things missing were other platforms (it's Android-only) and journaling. So I built my own version, ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "kf",
+                  "text": "Dumper: Habits & Journal",
+                  "marks": ["strong"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "kg",
+                  "text": ". It combines tasks, detailed habits, daily journaling, and a quick capture flow (with widgets and a macOS tray app) so you can dump a note in seconds and sort it later.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "kj",
+              "style": "h2",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "ki",
+                  "text": "How I Started",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "kp",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "kk",
+                  "text": "I opened an empty folder in OpenCode (the tool I use to run my AI coding agents) and started writing. I know web development well, so I picked a stack where I already have my own taste and AI works best: TypeScript, TanStack Router, Tailwind CSS, ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "kl",
+                  "text": "shadcn/ui",
+                  "marks": ["code"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "km",
+                  "text": ", strict ESLint with custom rules, and a ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "kn",
+                  "text": "pnpm",
+                  "marks": ["code"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "ko",
+                  "text": " workspace.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "ku",
+              "style": "normal",
+              "markDefs": [
+                {
+                  "_key": "kr",
+                  "_type": "link",
+                  "href": "https://arslan.io/2026/09/11/how-i-manage-my-agents/"
+                }
+              ],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "kq",
+                  "text": "At first I didn't have a good system for planning docs. I tried wikis and a few libraries, none of them felt right. Later I saw ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "ks",
+                  "text": "Fatih Arslan's blog post",
+                  "marks": ["kr"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "kt",
+                  "text": " and adapted his approach into my own version. Every task gets a dated folder with short markdown files (problem, investigation, solution, retro) before code changes happen.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "kw",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "kv",
+                  "text": "Here is where the project stands right now:",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "ky",
+              "style": "normal",
+              "listItem": "bullet",
+              "level": 1,
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "kx",
+                  "text": "255 plans",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "k10",
+              "style": "normal",
+              "listItem": "bullet",
+              "level": 1,
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "kz",
+                  "text": "976 plan documents, totaling ~62,009 lines",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "k12",
+              "style": "normal",
+              "listItem": "bullet",
+              "level": 1,
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "k11",
+                  "text": "4 main stacks and tooling: Kotlin (Android and KMP shared core), TypeScript (desktop, Cloudflare Worker, admin, web), Swift (iOS), Astro (marketing site), plus SQL and shell scripts",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "k14",
+              "style": "normal",
+              "listItem": "bullet",
+              "level": 1,
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "k13",
+                  "text": "800 commits",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "k16",
+              "style": "h2",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "k15",
+                  "text": "Two Things That Mattered Most: Monorepo and Modular Structure",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "k1c",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "k17",
+                  "text": "Looking back, two decisions carried most of the weight: keeping everything in a ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "k18",
+                  "text": "monorepo",
+                  "marks": ["strong"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "k19",
+                  "text": " and keeping the code ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "k1a",
+                  "text": "modular",
+                  "marks": ["strong"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "k1b",
+                  "text": ".",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "k1e",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "k1d",
+                  "text": "The Cloudflare backend, the static Astro website, desktop, Android, iOS, and the admin app all live in the same repo. That's what actually makes the plans work well. When an agent looks at a task, it can see the real API and every client in one place instead of guessing.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "k1i",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "k1f",
+                  "text": "Keeping things modular paid off just as much. Separating features cleanly, and putting shared mobile logic into a Kotlin Multiplatform (KMP) core, made big changes and porting features way easier. For example, I started the desktop app on Electron, then realized it was too big for a small capture app and moved to ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "k1g",
+                  "text": "tinyjs",
+                  "marks": ["code"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "k1h",
+                  "text": ". It was still painful, but because the structure was modular and documented in the plans, the agent already knew every feature we used in Electron and how it was built.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "k1l",
+              "style": "h2",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "k1j",
+                  "text": "Skills Instead of ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "k1k",
+                  "text": "AGENTS.md",
+                  "marks": ["code"]
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "k1v",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "k1m",
+                  "text": "Once the planning approach settled, I turned it into two custom skills: ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "k1n",
+                  "text": "@create-task",
+                  "marks": ["code"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "k1o",
+                  "text": " and ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "k1p",
+                  "text": "@task",
+                  "marks": ["code"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "k1q",
+                  "text": ". ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "k1r",
+                  "text": "@create-task",
+                  "marks": ["code"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "k1s",
+                  "text": " lets me talk through technical details without writing any code. ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "k1t",
+                  "text": "@task",
+                  "marks": ["code"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "k1u",
+                  "text": " explains how plans work and guides the agent through them.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "k21",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "k1w",
+                  "text": "I deleted ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "k1x",
+                  "text": "AGENTS.md",
+                  "marks": ["code"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "k1y",
+                  "text": " completely. Agents ignored generic text sitting in one big file, and keeping it updated was hard to follow. Focused skills (like ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "k1z",
+                  "text": "impeccable",
+                  "marks": ["code"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "k20",
+                  "text": " and my own two) worked much better.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "k23",
+              "style": "h2",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "k22",
+                  "text": "Features I Killed",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "k25",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "k24",
+                  "text": "With AI, adding a feature feels almost free. I thought more features meant people would buy the app, so instead of releasing and polishing it, I kept adding things.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "k27",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "k26",
+                  "text": "The hard part isn't building features, it's refining them across multiple clients. You end up thinking about every detail three times. Once I decided to go free first and actually use the Android and desktop apps every day, I realized how much bloat I had added and started cutting:",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "k29",
+              "style": "normal",
+              "listItem": "bullet",
+              "level": 1,
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "k28",
+                  "text": "AI chat screens: too slow, typing a task directly was faster.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "k2b",
+              "style": "normal",
+              "listItem": "bullet",
+              "level": 1,
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "k2a",
+                  "text": "Attachments and images: never used them once. This isn't Jira. If you need a file, paste a link.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "k2d",
+              "style": "normal",
+              "listItem": "bullet",
+              "level": 1,
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "k2c",
+                  "text": "Markdown notes: never worked smoothly, and I already have a good note app.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "k2f",
+              "style": "normal",
+              "listItem": "bullet",
+              "level": 1,
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "k2e",
+                  "text": "Calendar: messy, never used it once, tasks with reminders were enough.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "k2h",
+              "style": "normal",
+              "listItem": "bullet",
+              "level": 1,
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "k2g",
+                  "text": "Workspaces: I got annoyed because every time I switched I forgot the tasks in the other one.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "k2j",
+              "style": "normal",
+              "listItem": "bullet",
+              "level": 1,
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "k2i",
+                  "text": "Cross-device notification suppression: hiding desktop notifications when mobile already showed them was too hard to be worth it.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "k2l",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "k2k",
+                  "text": "Plans helped a lot when removing things too. Since every feature had a record of how and when we built it, deleting them was easy. The AI also warned me whenever a new idea was close to something we had already built or cut.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "k2n",
+              "style": "h2",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "k2m",
+                  "text": "Things That Went Wrong",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "k2p",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "k2o",
+                  "text": "It wasn't all smooth. A few things hurt badly.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "k2v",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "k2q",
+                  "text": "The most frustrating one started when I saw dependency warnings on Twitter and updated packages to the latest versions. After that, the desktop app would start fine, then stop syncing with the backend after a while. The AI looked into it, decided it was a socket bug in the app, and tried fixing it over and over without luck. I said it might be related to ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "k2r",
+                  "text": "tinyjs",
+                  "marks": ["code"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "k2s",
+                  "text": " since it started right after the upgrade. It checked, found a bug inside ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "k2t",
+                  "text": "tinyjs",
+                  "marks": ["code"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "k2u",
+                  "text": ", and opened an issue about it. I didn't believe it was a library bug, so I told it to delete the issue and look deeper. It downgraded the version and the problem went away. That took the whole day and a lot of tokens. Right now if I try to upgrade that package again, I'm 100% sure the plans will warn me.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "k2x",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "k2w",
+                  "text": "Backend encryption was also painful. I almost lost all of my data, and my first design didn't work well with multiple clients, so I had to change it. Sync was another rough spot. I had no experience with sync before this, so every edge case took a lot of work.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "k2z",
+              "style": "h2",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "k2y",
+                  "text": "iOS in 3 Days",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "k31",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "k30",
+                  "text": "Early on I tried building all clients at once, including iOS, even though I had no mobile experience. It was too much, so I paused iOS until I figured out how I wanted to build it. Because that was in the plans, I didn't have to keep reminding the AI that iOS was paused.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "k35",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "k32",
+                  "text": "I focused on desktop and Android first, using our modular Kotlin core. When both of them were solid, building the iOS app took ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "k33",
+                  "text": "3 days",
+                  "marks": ["strong"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "k34",
+                  "text": ". The shared core was already there, and we had plans for every Android feature, so we basically copied them over.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "k37",
+              "style": "h2",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "k36",
+                  "text": "What I Learned",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "k39",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "k38",
+                  "text": "I'm using this same approach on my other projects now and it helps a lot. AI makes it much easier to explore new areas, test things, polish, migrate, or copy working patterns across platforms.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "k3b",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "k3a",
+                  "text": "Still, details take time. Creativity takes time. It's easy to get lost in options when building is this fast, and using AI on a live app when you don't even have customers complaining when something breaks is even harder. Development isn't solved, and maintenance is still a real thing. What changed is how fast we can try things, drop what doesn't work, and improve.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "k3g",
+              "style": "normal",
+              "markDefs": [
+                {
+                  "_key": "k3d",
+                  "_type": "link",
+                  "href": "https://dumperapp.com"
+                }
+              ],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "k3c",
+                  "text": "If you want to try it, Dumper is free at ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "k3e",
+                  "text": "dumperapp.com",
+                  "marks": ["k3d"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "k3f",
+                  "text": ".",
+                  "marks": []
+                }
+              ]
+            }
+          ],
+          "published_on": "2026-12-26T14:23:40.164Z",
+          "reading_time": 7,
+          "tags": [
+            {
+              "name": "ai"
+            },
+            {
+              "name": "planning"
+            },
+            {
+              "name": "productivity"
+            },
+            {
+              "name": "mobile"
+            }
+          ],
+          "cover": {
+            "$media": {
+              "url": "/cms/testing-my-ai-planning-workflow-on-a-real-app-cover.webp",
+              "filename": "testing-my-ai-planning-workflow-on-a-real-app-cover.webp",
+              "alt": "Open notebook with a project plan and launch checklist, sticky notes, a laptop, and a phone showing a task list"
+            }
+          },
+          "order": 1,
+          "language": "en"
+        },
+        "locale": "en"
+      },
+      {
+        "id": "posts:testing-my-ai-planning-workflow-on-a-real-app:tr",
+        "slug": "testing-my-ai-planning-workflow-on-a-real-app",
+        "status": "draft",
+        "data": {
+          "title": "Yapay Zekâ Planlama Akışımı Gerçek Bir Uygulamada Test Etmek",
+          "excerpt": "Dumper’ı masaüstü, Android ve iOS’ta yapay zekâ ajanlarıyla 5,5 aydır geliştiriyorum: 976 plan dokümanı ve bir sürü silinmiş özellik.",
+          "body": [
+            {
+              "_type": "block",
+              "_key": "kmv",
+              "style": "normal",
+              "markDefs": [
+                {
+                  "_key": "kmn",
+                  "_type": "link",
+                  "href": "https://ibrahimturan.com/blog/documentation-first-ai-development/"
+                },
+                {
+                  "_key": "kmq",
+                  "_type": "link",
+                  "href": "https://dumperapp.com"
+                }
+              ],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "kmm",
+                  "text": "Birkaç ay önce basit bir web sitesinde ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "kmo",
+                  "text": "dokümantasyonun yapay zekâ ile geliştirmeye nasıl yardımcı olduğunu",
+                  "marks": ["kmn"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "kmp",
+                  "text": " yazmıştım. Sonrasında aynı yaklaşımı gerçek bir projede denemek istedim. ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "kmr",
+                  "text": "Dumper",
+                  "marks": ["kmq"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "kms",
+                  "text": " (",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "kmt",
+                  "text": "dumperapp.com",
+                  "marks": ["code"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "kmu",
+                  "text": ") 5,5 aydır geliştiriyorum ve son 3 aydır planlama yöntemimi bu projede kullanıyorum. Tüm büyük işletim sistemlerinde çalışıyor ve kodu elle yazmadım. Geliştirmeden yayına kadar her şeyi yapay zekâ ajanları benim gözetimimde yaptı.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "kmx",
+              "style": "h2",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "kmw",
+                  "text": "Neden Yaptım",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "kmz",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "kmy",
+                  "text": "DEHB’im var ve detayları kolayca unutuyorum. Bir retro toplantısında üzerinde ne çalıştığını hatırlamamak biraz şüpheli görünüyor. Ben de yaptıklarımı görevlerimin yanına not almaya başladım: araştırdığım şeyler, hazırladığım sunumlar, toplantılarda konuştuklarımız, sonrasında yapmam gerekenler. Sorun, bunu sürdürebilmekti. Denediğim her araç karmaşık geldi. Sadece bir şeyler yazabileceğim, ne olduğuna sonra karar verebileceğim, her yerden açabileceğim ve senkronize olan basit ve hızlı bir şey istiyordum.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "kn3",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "kn0",
+                  "text": "Alışkanlıklar ve günlük görevler için HabitNow’u buldum. Detaylı ve akıcıydı. Eksik olan tek şey diğer platformlar (yalnızca Android’de çalışıyor) ve günlük tutmaktı. Ben de kendi sürümümü yaptım: ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "kn1",
+                  "text": "Dumper: Habits & Journal",
+                  "marks": ["strong"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "kn2",
+                  "text": ". Görevleri, detaylı alışkanlıkları, günlük tutmayı ve hızlı yakalama akışını (widget’lar ve bir macOS tray uygulamasıyla) birleştiriyor; böylece bir notu saniyeler içinde bırakıp sonra düzenleyebiliyorsunuz.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "kn5",
+              "style": "h2",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "kn4",
+                  "text": "Nasıl Başladım",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "knb",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "kn6",
+                  "text": "OpenCode’da (yapay zekâ kodlama ajanlarımı çalıştırdığım araç) boş bir klasör açtım ve yazmaya başladım. Web geliştirmeyi iyi biliyorum; bu yüzden kendi zevkimi zaten oturttuğum ve yapay zekânın en iyi çalıştığı bir stack seçtim: TypeScript, TanStack Router, Tailwind CSS, ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "kn7",
+                  "text": "shadcn/ui",
+                  "marks": ["code"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "kn8",
+                  "text": ", özel kurallı katı ESLint ve bir ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "kn9",
+                  "text": "pnpm",
+                  "marks": ["code"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "kna",
+                  "text": " workspace.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "kng",
+              "style": "normal",
+              "markDefs": [
+                {
+                  "_key": "knd",
+                  "_type": "link",
+                  "href": "https://arslan.io/2026/09/11/how-i-manage-my-agents/"
+                }
+              ],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "knc",
+                  "text": "Başta planlama dokümanları için iyi bir sistemim yoktu. Wiki’leri ve birkaç kütüphaneyi denedim, hiçbiri doğru gelmedi. Sonra ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "kne",
+                  "text": "Fatih Arslan’ın blog yazısını",
+                  "marks": ["knd"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "knf",
+                  "text": " gördüm ve onun yaklaşımını kendi sürümüme uyarladım. Her görev, kod değişikliği yapılmadan önce kısa markdown dosyalarıyla (problem, inceleme, çözüm, retro) tarihli bir klasör alıyor.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "kni",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "knh",
+                  "text": "Projenin şu anki durumu şöyle:",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "knk",
+              "style": "normal",
+              "listItem": "bullet",
+              "level": 1,
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "knj",
+                  "text": "255 plan",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "knm",
+              "style": "normal",
+              "listItem": "bullet",
+              "level": 1,
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "knl",
+                  "text": "976 plan dokümanı, toplam ~62.009 satır",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "kno",
+              "style": "normal",
+              "listItem": "bullet",
+              "level": 1,
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "knn",
+                  "text": "4 ana stack ve araç: Kotlin (Android ve KMP ortak çekirdeği), TypeScript (masaüstü, Cloudflare Worker, admin, web), Swift (iOS), Astro (tanıtım sitesi); ayrıca SQL ve shell betikleri",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "knq",
+              "style": "normal",
+              "listItem": "bullet",
+              "level": 1,
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "knp",
+                  "text": "800 commit",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "kns",
+              "style": "h2",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "knr",
+                  "text": "En Çok İşe Yarayan İki Şey: Monorepo ve Modüler Yapı",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "kny",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "knt",
+                  "text": "Geriye dönüp baktığımda en çok farkı yaratan iki karar var: her şeyi bir ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "knu",
+                  "text": "monorepo",
+                  "marks": ["strong"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "knv",
+                  "text": " içinde tutmak ve kodu ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "knw",
+                  "text": "modüler",
+                  "marks": ["strong"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "knx",
+                  "text": " tutmak.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "ko0",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "knz",
+                  "text": "Cloudflare backend’i, statik Astro sitesi, masaüstü, Android, iOS ve admin uygulaması aynı repoda yaşıyor. Planların bu kadar iyi çalışmasının asıl sebebi bu. Bir ajan bir göreve baktığında tahmin yürütmek yerine gerçek API’yi ve tüm istemcileri tek yerde görebiliyor.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "ko4",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "ko1",
+                  "text": "İşleri modüler tutmak da aynı derecede işe yaradı. Özellikleri temiz biçimde ayırmak ve ortak mobil mantığı bir Kotlin Multiplatform (KMP) çekirdeğine koymak, büyük değişiklikleri ve özellikleri taşımayı çok kolaylaştırdı. Örneğin masaüstü uygulamasına Electron ile başladım, sonra bunun küçük bir yakalama uygulaması için fazla büyük olduğunu fark edip ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "ko2",
+                  "text": "tinyjs",
+                  "marks": ["code"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "ko3",
+                  "text": " tarafına geçtim. Yine de sancılıydı, ama yapı modüler ve planlarda belgelendiği için ajan Electron’da kullandığımız her özelliği ve nasıl kurulduğunu zaten biliyordu.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "ko7",
+              "style": "h2",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "ko5",
+                  "text": "AGENTS.md",
+                  "marks": ["code"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "ko6",
+                  "text": " Yerine Skill’ler",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "koh",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "ko8",
+                  "text": "Planlama yaklaşımı oturduktan sonra bunu iki özel skill’e dönüştürdüm: ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "ko9",
+                  "text": "@create-task",
+                  "marks": ["code"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "koa",
+                  "text": " ve ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "kob",
+                  "text": "@task",
+                  "marks": ["code"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "koc",
+                  "text": ". ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "kod",
+                  "text": "@create-task",
+                  "marks": ["code"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "koe",
+                  "text": ", hiç kod yazmadan teknik detayları konuşmamı sağlıyor. ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "kof",
+                  "text": "@task",
+                  "marks": ["code"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "kog",
+                  "text": " ise planların nasıl işlediğini anlatıyor ve ajanı planlar boyunca yönlendiriyor.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "kom",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "koi",
+                  "text": "AGENTS.md",
+                  "marks": ["code"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "koj",
+                  "text": " dosyasını tamamen sildim. Ajanlar tek büyük dosyada duran genel metinleri görmezden geliyordu ve güncel tutmak da takip etmesi zor bir işti. Odaklı skill’ler (",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "kok",
+                  "text": "impeccable",
+                  "marks": ["code"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "kol",
+                  "text": " ve kendi yazdığım iki skill gibi) çok daha iyi çalıştı.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "koo",
+              "style": "h2",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "kon",
+                  "text": "Kaldırdığım Özellikler",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "koq",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "kop",
+                  "text": "Yapay zekâ ile bir özellik eklemek neredeyse bedava gibi geliyor. Daha fazla özelliğin insanları uygulamayı satın almaya iteceğini düşündüm; bu yüzden uygulamayı yayınlayıp cilalamak yerine sürekli yeni şeyler ekledim.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "kos",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "kor",
+                  "text": "Zor kısım özellikleri geliştirmek değil, onları birden fazla istemcide iyileştirmek. Her detayı üç kez düşünüyorsunuz. Önce ücretsiz yapmaya ve Android ile masaüstü uygulamalarını her gün gerçekten kullanmaya karar verince o kadar çok şişkinlik eklediğimi fark ettim ve kaldırmaya başladım:",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "kou",
+              "style": "normal",
+              "listItem": "bullet",
+              "level": 1,
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "kot",
+                  "text": "Yapay zekâ sohbet ekranları: çok yavaştı, görevi doğrudan yazmak daha hızlıydı.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "kow",
+              "style": "normal",
+              "listItem": "bullet",
+              "level": 1,
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "kov",
+                  "text": "Ekler ve görseller: bir kez bile kullanmadım. Burası Jira değil. Bir dosyaya ihtiyacınız varsa bağlantıyı yapıştırmanız yeterli.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "koy",
+              "style": "normal",
+              "listItem": "bullet",
+              "level": 1,
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "kox",
+                  "text": "Markdown notları: hiçbir zaman düzgün çalışmadı ve zaten iyi bir not uygulamam var.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "kp0",
+              "style": "normal",
+              "listItem": "bullet",
+              "level": 1,
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "koz",
+                  "text": "Takvim: karmakarışıktı, bir kez bile kullanmadım; hatırlatıcılı görevler yeterliydi.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "kp2",
+              "style": "normal",
+              "listItem": "bullet",
+              "level": 1,
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "kp1",
+                  "text": "Çalışma alanları: her geçişte diğerindeki görevleri unuttuğum için sinir bozucuydu.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "kp4",
+              "style": "normal",
+              "listItem": "bullet",
+              "level": 1,
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "kp3",
+                  "text": "Cihazlar arası bildirim bastırma: mobilde zaten gösterilen bildirimleri masaüstünde gizlemek, uğraşmaya değmeyecek kadar zordu.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "kp6",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "kp5",
+                  "text": "Planlar bir şeyleri kaldırırken de çok işe yaradı. Her özelliğin nasıl ve ne zaman geliştirildiğine dair bir kaydı olduğu için onları silmek kolaydı. Yapay zekâ ayrıca yeni bir fikir daha önce geliştirdiğimiz ya da kaldırdığımız bir şeye yaklaştığında beni uyarıyordu.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "kp8",
+              "style": "h2",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "kp7",
+                  "text": "Ters Giden Şeyler",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "kpa",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "kp9",
+                  "text": "Her şey yolunda gitmedi. Bazı şeyler canımı çok yaktı.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "kpg",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "kpb",
+                  "text": "En sinir bozucu olanı, Twitter’da bağımlılık uyarılarını görüp paketleri en son sürümlerine güncellememle başladı. Ondan sonra masaüstü uygulaması düzgün açılıyor, ancak bir süre sonra backend ile senkronize olmayı kesiyordu. Yapay zekâ konuyu inceledi, bunun uygulamada bir socket hatası olduğuna karar verdi ve sonuç alamadan tekrar tekrar düzeltmeye çalıştı. Bunun güncellemeden hemen sonra başladığını, yani ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "kpc",
+                  "text": "tinyjs",
+                  "marks": ["code"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "kpd",
+                  "text": " ile ilgili olabileceğini söyledim. Kontrol etti, ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "kpe",
+                  "text": "tinyjs",
+                  "marks": ["code"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "kpf",
+                  "text": " içinde bir hata buldu ve bununla ilgili bir issue açtı. Bunun bir kütüphane hatası olduğuna inanmadım, bu yüzden issue’yu silmesini ve daha derine bakmasını söyledim. Sürümü düşürdü ve sorun ortadan kalktı. Bu yüzden koca bir gün ve bir sürü token gitti. Şu anda o paketi tekrar güncellemeyi denersem, planların beni %100 uyaracağından eminim.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "kpi",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "kph",
+                  "text": "Backend şifrelemesi de sancılıydı. Neredeyse tüm verilerimi kaybediyordum ve ilk tasarımım birden fazla istemciyle iyi çalışmıyordu, bu yüzden değiştirmek zorunda kaldım. Senkronizasyon da zorlu bir alandı. Bundan önce senkronizasyonla hiç deneyimim yoktu, bu yüzden her edge case çok emek istedi.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "kpk",
+              "style": "h2",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "kpj",
+                  "text": "3 Günde iOS",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "kpm",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "kpl",
+                  "text": "Başlarda mobil deneyimim olmamasına rağmen iOS dahil tüm istemcileri aynı anda geliştirmeyi denedim. Bu fazla geldi, bu yüzden nasıl yapmak istediğime karar verene kadar iOS’u duraklattım. Bu planlarda yazdığı için yapay zekâya iOS’un duraklatıldığını sürekli hatırlatmam gerekmedi.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "kpq",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "kpn",
+                  "text": "Önce modüler Kotlin çekirdeğimizi kullanarak masaüstü ve Android’e odaklandım. İkisi de sağlam hale gelince iOS uygulamasını geliştirmek ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "kpo",
+                  "text": "3 gün",
+                  "marks": ["strong"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "kpp",
+                  "text": " sürdü. Ortak çekirdek zaten hazırdı ve her Android özelliği için planlarımız vardı; yani kabaca onları kopyaladık.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "kps",
+              "style": "h2",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "kpr",
+                  "text": "Öğrendiklerim",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "kpu",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "kpt",
+                  "text": "Şu anda bu aynı yaklaşımı diğer projelerimde kullanıyorum ve çok işe yarıyor. Yapay zekâ yeni alanları keşfetmeyi, bir şeyleri test etmeyi, cilalamayı, taşımayı ya da çalışan pattern’leri platformlar arasında kopyalamayı çok kolaylaştırıyor.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "kpw",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "kpv",
+                  "text": "Yine de detaylar zaman alıyor. Yaratıcılık zaman alıyor. Bu kadar hızlı geliştirme yaparken seçenekler arasında kaybolmak kolay; canlı bir uygulamada yapay zekâ kullanmak, bir şey bozulduğunda şikâyet edecek müşterileriniz bile yokken daha da zor. Geliştirme çözülmüş bir problem değil ve bakım hâlâ gerçek bir mesele. Değişen şey, bir şeyleri deneme, işe yaramayanı bırakma ve iyileştirme hızımız.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "kq1",
+              "style": "normal",
+              "markDefs": [
+                {
+                  "_key": "kpy",
+                  "_type": "link",
+                  "href": "https://dumperapp.com"
+                }
+              ],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "kpx",
+                  "text": "Denemek isterseniz Dumper ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "kpz",
+                  "text": "dumperapp.com",
+                  "marks": ["kpy"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "kq0",
+                  "text": " adresinde ücretsiz.",
+                  "marks": []
+                }
+              ]
+            }
+          ],
+          "published_on": "2026-12-26T14:23:40.164Z",
+          "reading_time": 7,
+          "tags": [
+            {
+              "name": "ai"
+            },
+            {
+              "name": "planning"
+            },
+            {
+              "name": "productivity"
+            },
+            {
+              "name": "mobile"
+            }
+          ],
+          "cover": {
+            "$media": {
+              "url": "/cms/testing-my-ai-planning-workflow-on-a-real-app-cover.webp",
+              "filename": "testing-my-ai-planning-workflow-on-a-real-app-cover.webp",
+              "alt": "Open notebook with a project plan and launch checklist, sticky notes, a laptop, and a phone showing a task list"
+            }
+          },
+          "order": 1,
+          "language": "tr"
+        },
+        "locale": "tr",
+        "translationOf": "posts:testing-my-ai-planning-workflow-on-a-real-app:en"
+      },
+      {
         "id": "posts:documentation-first-ai-development:en",
         "slug": "documentation-first-ai-development",
         "status": "published",
@@ -2133,7 +3900,7 @@
               "alt": "Open notebook with planning notes, sticky notes, and a laptop"
             }
           },
-          "order": 1,
+          "order": 2,
           "language": "en"
         },
         "locale": "en"
@@ -3378,7 +5145,7 @@
               "alt": "Open notebook with planning notes, sticky notes, and a laptop"
             }
           },
-          "order": 1,
+          "order": 2,
           "language": "tr"
         },
         "locale": "tr",
@@ -4444,7 +6211,7 @@
             }
           },
           "source_url": "https://dev.to/_ibrahimturan/modular-frontend-architecture-2oae",
-          "order": 2,
+          "order": 3,
           "language": "en"
         },
         "locale": "en"
@@ -5503,7 +7270,7 @@
             }
           },
           "source_url": "https://dev.to/_ibrahimturan/modular-frontend-architecture-2oae",
-          "order": 2,
+          "order": 3,
           "language": "tr"
         },
         "locale": "tr",
@@ -5940,7 +7707,7 @@
             }
           },
           "source_url": "https://dev.to/_ibrahimturan/clean-architecture-in-modern-frontend-development-a-comprehensive-guide-hpp",
-          "order": 3,
+          "order": 4,
           "language": "en"
         },
         "locale": "en"
@@ -6334,7 +8101,7 @@
             }
           },
           "source_url": "https://dev.to/_ibrahimturan/clean-architecture-in-modern-frontend-development-a-comprehensive-guide-hpp",
-          "order": 3,
+          "order": 4,
           "language": "tr"
         },
         "locale": "tr",
@@ -6437,7 +8204,7 @@
             }
           },
           "source_url": "https://dev.to/_ibrahimturan/how-to-parse-formdata-values-with-netlify-functions-v2-52i2",
-          "order": 4,
+          "order": 5,
           "language": "en"
         },
         "locale": "en"
@@ -6539,7 +8306,7 @@
             }
           },
           "source_url": "https://dev.to/_ibrahimturan/how-to-parse-formdata-values-with-netlify-functions-v2-52i2",
-          "order": 4,
+          "order": 5,
           "language": "tr"
         },
         "locale": "tr",
@@ -8001,7 +9768,7 @@
             }
           },
           "source_url": "https://dev.to/_ibrahimturan/effortless-animations-with-autoanimate-in-vue-3-18kl",
-          "order": 5,
+          "order": 6,
           "language": "en"
         },
         "locale": "en"
@@ -9438,7 +11205,7 @@
             }
           },
           "source_url": "https://dev.to/_ibrahimturan/effortless-animations-with-autoanimate-in-vue-3-18kl",
-          "order": 5,
+          "order": 6,
           "language": "tr"
         },
         "locale": "tr",
@@ -10538,7 +12305,7 @@
             }
           },
           "source_url": "https://dev.to/_ibrahimturan/adding-pwa-to-vite-applications-1bce",
-          "order": 6,
+          "order": 7,
           "language": "en"
         },
         "locale": "en"
@@ -11728,7 +13495,7 @@
             }
           },
           "source_url": "https://dev.to/_ibrahimturan/adding-pwa-to-vite-applications-1bce",
-          "order": 6,
+          "order": 7,
           "language": "tr"
         },
         "locale": "tr",
@@ -12919,7 +14686,7 @@
             }
           },
           "source_url": "https://dev.to/_ibrahimturan/vite-uygulamasina-pwa-ozelligi-nasil-eklenir-4593",
-          "order": 7,
+          "order": 8,
           "language": "tr"
         },
         "locale": "en"
@@ -13345,7 +15112,7 @@
             }
           },
           "source_url": "https://dev.to/_ibrahimturan/how-to-prevent-chrome-form-auto-fill-on-vue-311c",
-          "order": 8,
+          "order": 9,
           "language": "en"
         },
         "locale": "en"
@@ -13777,7 +15544,7 @@
             }
           },
           "source_url": "https://dev.to/_ibrahimturan/how-to-prevent-chrome-form-auto-fill-on-vue-311c",
-          "order": 8,
+          "order": 9,
           "language": "tr"
         },
         "locale": "tr",

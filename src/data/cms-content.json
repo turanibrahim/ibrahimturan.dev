@@ -583,6 +583,874 @@
       ],
       "posts": [
         {
+          "title": "Testing My AI Planning Workflow on a Real App",
+          "slug": "testing-my-ai-planning-workflow-on-a-real-app",
+          "excerpt": "Five and a half months of building Dumper across desktop, Android, and iOS with AI agents, 976 plan documents, and a lot of deleted features.",
+          "bodyPortableText": [
+            {
+              "_type": "block",
+              "_key": "k9",
+              "style": "normal",
+              "markDefs": [
+                {
+                  "_key": "k1",
+                  "_type": "link",
+                  "href": "https://ibrahimturan.com/blog/documentation-first-ai-development/"
+                },
+                {
+                  "_key": "k4",
+                  "_type": "link",
+                  "href": "https://dumperapp.com"
+                }
+              ],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "k0",
+                  "text": "A couple of months ago I wrote about ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "k2",
+                  "text": "how documentation helps when building with AI",
+                  "marks": ["k1"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "k3",
+                  "text": " on a simple website. After that I wanted to try the same approach on a real project. I've been developing ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "k5",
+                  "text": "Dumper",
+                  "marks": ["k4"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "k6",
+                  "text": " (",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "k7",
+                  "text": "dumperapp.com",
+                  "marks": ["code"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "k8",
+                  "text": ") for 5.5 months now, and I've been using my planning method on it for the last 3 months. It runs on all major operating systems, and I haven't written the code by hand. From development to deployment, AI agents did it under my supervision.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "kb",
+              "style": "h2",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "ka",
+                  "text": "Why I Built It",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "kd",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "kc",
+                  "text": "I have ADHD and I forget details easily. In a retro meeting, not remembering what you worked on looks a bit suspicious. So I started logging what I did next to my tasks: things I researched, presentations I prepped, what we talked about in meetings, what I needed to do after. The problem was keeping up with it. Every tool I tried felt messy. I just wanted something simple and fast where I could write something down, decide what it is later, open it anywhere, and have it synced.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "kh",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "ke",
+                  "text": "I found HabitNow for habits and daily tasks. It was detailed and smooth. The only things missing were other platforms (it's Android-only) and journaling. So I built my own version, ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "kf",
+                  "text": "Dumper: Habits & Journal",
+                  "marks": ["strong"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "kg",
+                  "text": ". It combines tasks, detailed habits, daily journaling, and a quick capture flow (with widgets and a macOS tray app) so you can dump a note in seconds and sort it later.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "kj",
+              "style": "h2",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "ki",
+                  "text": "How I Started",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "kp",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "kk",
+                  "text": "I opened an empty folder in OpenCode (the tool I use to run my AI coding agents) and started writing. I know web development well, so I picked a stack where I already have my own taste and AI works best: TypeScript, TanStack Router, Tailwind CSS, ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "kl",
+                  "text": "shadcn/ui",
+                  "marks": ["code"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "km",
+                  "text": ", strict ESLint with custom rules, and a ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "kn",
+                  "text": "pnpm",
+                  "marks": ["code"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "ko",
+                  "text": " workspace.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "ku",
+              "style": "normal",
+              "markDefs": [
+                {
+                  "_key": "kr",
+                  "_type": "link",
+                  "href": "https://arslan.io/2026/09/11/how-i-manage-my-agents/"
+                }
+              ],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "kq",
+                  "text": "At first I didn't have a good system for planning docs. I tried wikis and a few libraries, none of them felt right. Later I saw ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "ks",
+                  "text": "Fatih Arslan's blog post",
+                  "marks": ["kr"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "kt",
+                  "text": " and adapted his approach into my own version. Every task gets a dated folder with short markdown files (problem, investigation, solution, retro) before code changes happen.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "kw",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "kv",
+                  "text": "Here is where the project stands right now:",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "ky",
+              "style": "normal",
+              "listItem": "bullet",
+              "level": 1,
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "kx",
+                  "text": "255 plans",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "k10",
+              "style": "normal",
+              "listItem": "bullet",
+              "level": 1,
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "kz",
+                  "text": "976 plan documents, totaling ~62,009 lines",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "k12",
+              "style": "normal",
+              "listItem": "bullet",
+              "level": 1,
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "k11",
+                  "text": "4 main stacks and tooling: Kotlin (Android and KMP shared core), TypeScript (desktop, Cloudflare Worker, admin, web), Swift (iOS), Astro (marketing site), plus SQL and shell scripts",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "k14",
+              "style": "normal",
+              "listItem": "bullet",
+              "level": 1,
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "k13",
+                  "text": "800 commits",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "k16",
+              "style": "h2",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "k15",
+                  "text": "Two Things That Mattered Most: Monorepo and Modular Structure",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "k1c",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "k17",
+                  "text": "Looking back, two decisions carried most of the weight: keeping everything in a ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "k18",
+                  "text": "monorepo",
+                  "marks": ["strong"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "k19",
+                  "text": " and keeping the code ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "k1a",
+                  "text": "modular",
+                  "marks": ["strong"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "k1b",
+                  "text": ".",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "k1e",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "k1d",
+                  "text": "The Cloudflare backend, the static Astro website, desktop, Android, iOS, and the admin app all live in the same repo. That's what actually makes the plans work well. When an agent looks at a task, it can see the real API and every client in one place instead of guessing.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "k1i",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "k1f",
+                  "text": "Keeping things modular paid off just as much. Separating features cleanly, and putting shared mobile logic into a Kotlin Multiplatform (KMP) core, made big changes and porting features way easier. For example, I started the desktop app on Electron, then realized it was too big for a small capture app and moved to ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "k1g",
+                  "text": "tinyjs",
+                  "marks": ["code"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "k1h",
+                  "text": ". It was still painful, but because the structure was modular and documented in the plans, the agent already knew every feature we used in Electron and how it was built.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "k1l",
+              "style": "h2",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "k1j",
+                  "text": "Skills Instead of ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "k1k",
+                  "text": "AGENTS.md",
+                  "marks": ["code"]
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "k1v",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "k1m",
+                  "text": "Once the planning approach settled, I turned it into two custom skills: ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "k1n",
+                  "text": "@create-task",
+                  "marks": ["code"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "k1o",
+                  "text": " and ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "k1p",
+                  "text": "@task",
+                  "marks": ["code"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "k1q",
+                  "text": ". ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "k1r",
+                  "text": "@create-task",
+                  "marks": ["code"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "k1s",
+                  "text": " lets me talk through technical details without writing any code. ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "k1t",
+                  "text": "@task",
+                  "marks": ["code"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "k1u",
+                  "text": " explains how plans work and guides the agent through them.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "k21",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "k1w",
+                  "text": "I deleted ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "k1x",
+                  "text": "AGENTS.md",
+                  "marks": ["code"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "k1y",
+                  "text": " completely. Agents ignored generic text sitting in one big file, and keeping it updated was hard to follow. Focused skills (like ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "k1z",
+                  "text": "impeccable",
+                  "marks": ["code"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "k20",
+                  "text": " and my own two) worked much better.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "k23",
+              "style": "h2",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "k22",
+                  "text": "Features I Killed",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "k25",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "k24",
+                  "text": "With AI, adding a feature feels almost free. I thought more features meant people would buy the app, so instead of releasing and polishing it, I kept adding things.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "k27",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "k26",
+                  "text": "The hard part isn't building features, it's refining them across multiple clients. You end up thinking about every detail three times. Once I decided to go free first and actually use the Android and desktop apps every day, I realized how much bloat I had added and started cutting:",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "k29",
+              "style": "normal",
+              "listItem": "bullet",
+              "level": 1,
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "k28",
+                  "text": "AI chat screens: too slow, typing a task directly was faster.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "k2b",
+              "style": "normal",
+              "listItem": "bullet",
+              "level": 1,
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "k2a",
+                  "text": "Attachments and images: never used them once. This isn't Jira. If you need a file, paste a link.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "k2d",
+              "style": "normal",
+              "listItem": "bullet",
+              "level": 1,
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "k2c",
+                  "text": "Markdown notes: never worked smoothly, and I already have a good note app.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "k2f",
+              "style": "normal",
+              "listItem": "bullet",
+              "level": 1,
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "k2e",
+                  "text": "Calendar: messy, never used it once, tasks with reminders were enough.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "k2h",
+              "style": "normal",
+              "listItem": "bullet",
+              "level": 1,
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "k2g",
+                  "text": "Workspaces: I got annoyed because every time I switched I forgot the tasks in the other one.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "k2j",
+              "style": "normal",
+              "listItem": "bullet",
+              "level": 1,
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "k2i",
+                  "text": "Cross-device notification suppression: hiding desktop notifications when mobile already showed them was too hard to be worth it.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "k2l",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "k2k",
+                  "text": "Plans helped a lot when removing things too. Since every feature had a record of how and when we built it, deleting them was easy. The AI also warned me whenever a new idea was close to something we had already built or cut.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "k2n",
+              "style": "h2",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "k2m",
+                  "text": "Things That Went Wrong",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "k2p",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "k2o",
+                  "text": "It wasn't all smooth. A few things hurt badly.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "k2v",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "k2q",
+                  "text": "The most frustrating one started when I saw dependency warnings on Twitter and updated packages to the latest versions. After that, the desktop app would start fine, then stop syncing with the backend after a while. The AI looked into it, decided it was a socket bug in the app, and tried fixing it over and over without luck. I said it might be related to ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "k2r",
+                  "text": "tinyjs",
+                  "marks": ["code"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "k2s",
+                  "text": " since it started right after the upgrade. It checked, found a bug inside ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "k2t",
+                  "text": "tinyjs",
+                  "marks": ["code"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "k2u",
+                  "text": ", and opened an issue about it. I didn't believe it was a library bug, so I told it to delete the issue and look deeper. It downgraded the version and the problem went away. That took the whole day and a lot of tokens. Right now if I try to upgrade that package again, I'm 100% sure the plans will warn me.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "k2x",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "k2w",
+                  "text": "Backend encryption was also painful. I almost lost all of my data, and my first design didn't work well with multiple clients, so I had to change it. Sync was another rough spot. I had no experience with sync before this, so every edge case took a lot of work.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "k2z",
+              "style": "h2",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "k2y",
+                  "text": "iOS in 3 Days",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "k31",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "k30",
+                  "text": "Early on I tried building all clients at once, including iOS, even though I had no mobile experience. It was too much, so I paused iOS until I figured out how I wanted to build it. Because that was in the plans, I didn't have to keep reminding the AI that iOS was paused.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "k35",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "k32",
+                  "text": "I focused on desktop and Android first, using our modular Kotlin core. When both of them were solid, building the iOS app took ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "k33",
+                  "text": "3 days",
+                  "marks": ["strong"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "k34",
+                  "text": ". The shared core was already there, and we had plans for every Android feature, so we basically copied them over.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "k37",
+              "style": "h2",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "k36",
+                  "text": "What I Learned",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "k39",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "k38",
+                  "text": "I'm using this same approach on my other projects now and it helps a lot. AI makes it much easier to explore new areas, test things, polish, migrate, or copy working patterns across platforms.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "k3b",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "k3a",
+                  "text": "Still, details take time. Creativity takes time. It's easy to get lost in options when building is this fast, and using AI on a live app when you don't even have customers complaining when something breaks is even harder. Development isn't solved, and maintenance is still a real thing. What changed is how fast we can try things, drop what doesn't work, and improve.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "k3g",
+              "style": "normal",
+              "markDefs": [
+                {
+                  "_key": "k3d",
+                  "_type": "link",
+                  "href": "https://dumperapp.com"
+                }
+              ],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "k3c",
+                  "text": "If you want to try it, Dumper is free at ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "k3e",
+                  "text": "dumperapp.com",
+                  "marks": ["k3d"]
+                },
+                {
+                  "_type": "span",
+                  "_key": "k3f",
+                  "text": ".",
+                  "marks": []
+                }
+              ]
+            }
+          ],
+          "tags": ["ai", "planning", "productivity", "mobile"],
+          "publishedAt": "2026-12-26T14:23:40.164Z",
+          "readingTimeMinutes": 7,
+          "language": "en",
+          "image": {
+            "url": "/cms/testing-my-ai-planning-workflow-on-a-real-app-cover.webp",
+            "alt": "Open notebook with a project plan and launch checklist, sticky notes, a laptop, and a phone showing a task list",
+            "mimeType": "image/webp",
+            "width": 1200,
+            "height": 630
+          },
+          "order": 1
+        },
+        {
           "title": "How Documentation Helped Me Rebuild My Website with AI",
           "slug": "documentation-first-ai-development",
           "excerpt": "How a documentation-first planning workflow helped me rebuild my website with AI while keeping context, quality, and verification under control.",
@@ -1813,7 +2681,7 @@
             "width": 1200,
             "height": 630
           },
-          "order": 1
+          "order": 2
         },
         {
           "title": "Modular Frontend Architecture",
@@ -2855,7 +3723,7 @@
             "height": 1602
           },
           "sourceUrl": "https://dev.to/_ibrahimturan/modular-frontend-architecture-2oae",
-          "order": 2
+          "order": 3
         },
         {
           "title": "Clean Architecture in Modern Frontend Development: A Comprehensive Guide",
@@ -3273,7 +4141,7 @@
             "height": 627
           },
           "sourceUrl": "https://dev.to/_ibrahimturan/clean-architecture-in-modern-frontend-development-a-comprehensive-guide-hpp",
-          "order": 3
+          "order": 4
         },
         {
           "title": "How to parse FormData values with Netlify Functions V2",
@@ -3357,7 +4225,7 @@
             "height": 627
           },
           "sourceUrl": "https://dev.to/_ibrahimturan/how-to-parse-formdata-values-with-netlify-functions-v2-52i2",
-          "order": 4
+          "order": 5
         },
         {
           "title": "Effortless Animations With `AutoAnimate` in Vue 3",
@@ -4788,7 +5656,7 @@
             "height": 627
           },
           "sourceUrl": "https://dev.to/_ibrahimturan/effortless-animations-with-autoanimate-in-vue-3-18kl",
-          "order": 5
+          "order": 6
         },
         {
           "title": "Adding PWA to Vite Applications",
@@ -5862,7 +6730,7 @@
             "height": 664
           },
           "sourceUrl": "https://dev.to/_ibrahimturan/adding-pwa-to-vite-applications-1bce",
-          "order": 6
+          "order": 7
         },
         {
           "title": "Vite Uygulamasına PWA Özelliği Nasıl Eklenir",
@@ -7027,7 +7895,7 @@
             "height": 664
           },
           "sourceUrl": "https://dev.to/_ibrahimturan/vite-uygulamasina-pwa-ozelligi-nasil-eklenir-4593",
-          "order": 7
+          "order": 8
         },
         {
           "title": "How to prevent Chrome form auto fill on Vue?",
@@ -7433,7 +8301,7 @@
             "height": 468
           },
           "sourceUrl": "https://dev.to/_ibrahimturan/how-to-prevent-chrome-form-auto-fill-on-vue-311c",
-          "order": 8
+          "order": 9
         }
       ]
     },

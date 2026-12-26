@@ -26,5 +26,9 @@
   "prevent-chrome-form-autofill-vue": {
     "title": "Vue'da Chrome Form Otomatik Doldurmayı Nasıl Engellersiniz?",
     "excerpt": "Siteye giriş yaptığınızda Chrome şifre kaydetmeyi önerir ve bu otomatik doldurma arayüzü bozabilir. Vue'da bunu nasıl engelleyeceğinizi anlatıyorum."
+  },
+  "testing-my-ai-planning-workflow-on-a-real-app": {
+    "title": "Yapay Zekâ Planlama Akışımı Gerçek Bir Uygulamada Test Etmek",
+    "excerpt": "Dumper’ı masaüstü, Android ve iOS’ta yapay zekâ ajanlarıyla 5,5 aydır geliştiriyorum: 976 plan dokümanı ve bir sürü silinmiş özellik."
   }
 }
